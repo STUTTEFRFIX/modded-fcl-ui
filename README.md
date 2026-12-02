@@ -85,6 +85,7 @@ APK 作为 Release 附件发布（不放进 git 树，避免仓库膨胀）：
 
 ## 4. 文档
 
+- [**持续开发与交接**](DEVELOPMENT.md) · [文档索引](docs/README.md) · [工作日志](docs/WORKLOG.md)
 - [**UI 设计规范 V2（纸质）**](docs/19-UI设计规范-Design-System/README.md) · [HTML 原型](docs/19-UI设计规范-Design-System/prototypes/home-paper-v2.html) · [截图](docs/19-UI设计规范-Design-System/screenshots/home-paper-v2.png)
 - [模组关系图：架构与实现](docs/17-模组关系图/README.md)
 - [参考项目：Modpack Studio](docs/18-参考项目-Modpack-Studio/README.md)
